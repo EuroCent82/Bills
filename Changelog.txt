@@ -1,3 +1,11 @@
+[b]Bills 1.0.4[/b]
+Auf dem aktuellen Spiel kürzt der Handy-Patch die Einstellungsliste nicht mehr.
+Passt MyBills nicht sicher auf das Handy, bleibt das Spielpaket unverändert. Die App auf dem Firmenrechner bleibt.
+Braucht [b]PineLoader 1.1.0-alpha[/b].
+On the current game the phone patch no longer shortens the settings list.
+If MyBills cannot be added to the phone safely, the game package stays unchanged. The company computer app remains.
+Needs [b]PineLoader 1.1.0-alpha[/b].
+
 [b]Bills 1.0.3[/b]
 [b]Spielbindungen[/b] an die aktuelle Spielversion angepasst (Firma, Handy und Firmenrechner). Bytecode-Transformationen, Hook-Erkennung und Reflection für Kontostand, Zustandskopie und Abbuchungen aktualisiert.
 [b]Game bindings[/b] updated for the current game version (company, phone, and company computer). Bytecode transformations, hook detection, and reflection for balance, state copy, and debits updated.
